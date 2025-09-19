@@ -1,0 +1,74 @@
+body{
+    padding: 0;
+    margin: 50px;
+    box-sizing: border-box;
+}
+
+h1{
+    font-size: 150px;
+    font-weight: bolder;
+    margin-left: 400px;
+    margin-top: 40px;
+    margin-bottom: 30px;
+}
+
+#myForm{
+    display: flex;
+    justify-content: center;
+    gap:10px;
+}
+
+
+
+#input{
+    width: 1000px;
+    height: 50px;
+    border: 2px solid black;
+    padding: 10px;
+    color: black;
+    font-size: 20px;
+}
+
+
+#deadline{
+    width: 800px;
+    height: 50px;
+    border: 2px solid black;
+    padding: 10px;
+    color: black;
+    font-size: 20px;
+}
+
+.select{
+    width: 600px;
+    height: 70px;
+    border: 2px solid black;
+    padding: 30px;
+    color: black;
+    font-size: 20px;
+}
+
+#btn{
+ background: black;
+  color: white;
+  cursor: pointer;
+  transition: background 0.3s;
+  width: 300px;
+  height: 70px;
+  font-size: 20px;
+}
+
+
+#today{
+    font-size: 40px;
+    margin-bottom:70px;
+}
+
+#future{
+    font-size: 40px;
+    margin-bottom: 70px;
+}
+
+#completed{
+    font-size: 40px;
+}
